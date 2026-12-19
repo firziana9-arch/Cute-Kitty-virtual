@@ -108,17 +108,4 @@ html
         .cat-tail { transform-origin: 135px 175px; animation: tailWag 2s ease-in-out infinite; }
         .tail-angry { animation-duration: 0.4s !important; }
 
-        /* Bubbles & Water Splash */
-        @keyframes waterSplash {
-            0% { transform: scale(0.5) translateY(0); opacity: 0.9; }
-            100% { transform: scale(1.6) translateY(25px); opacity: 0; }
-        }
-        .water-splash {
-            position: absolute;
-            background: rgba(56, 189, 248, 0.75);
-            border-radius: 50%;
-            pointer-events: none;
-            animation: waterSplash 0.6s ease-out forwards;
-            z-index: 45;
-        }
-        .foam-bubb
+        
