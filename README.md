@@ -117,8 +117,4 @@ html
             position: absolute;
             background: rgba(56, 189, 248, 0.75);
             border-radius: 50%;
-            pointer-events: none;
-            animation: waterSplash 0.6s ease-out forwards;
-            z-index: 45;
-        }
-        .foam-bubb
+            pointer-events: 
